@@ -1,0 +1,74 @@
+body{
+margin:0;
+font-family:Arial;
+background:#121212;
+color:white;
+text-align:center;
+}
+
+/* Opening screen */
+
+#homeScreen{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+background:black;
+}
+
+/* Hide songs first */
+
+#mainContent{
+display:none;
+padding:40px;
+}
+
+/* Song layout */
+
+.songs{
+display:flex;
+justify-content:center;
+gap:30px;
+}
+
+/* Song card */
+
+.songCard{
+background:#181818;
+padding:15px;
+border-radius:10px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.songCard:hover{
+background:#282828;
+transform:scale(1.05);
+}
+
+.songCard img{
+width:150px;
+border-radius:10px;
+}
+
+/* Music player */
+
+.player{
+position:fixed;
+bottom:0;
+width:100%;
+background:#181818;
+padding:20px;
+}
+
+button{
+font-size:20px;
+margin:10px;
+cursor:pointer;
+}
+
+#progressBar{
+width:50%;
+}
+

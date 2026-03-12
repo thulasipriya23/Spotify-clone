@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Spotify Clone</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Opening Screen -->
+
+<div id="homeScreen">
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/1/19/Spotify_logo_without_text.svg" width="120">
+
+<h1>Spotify</h1>
+
+</div>
+
+
+<!-- Main Songs Page -->
+
+<div id="mainContent">
+
+<h2>Your Songs</h2>
+
+<div class="songs">
+
+<div class="songCard" onclick="playSong(0)">
+<img src="images/img1.jpeg">
+<p>Song 1</p>
+</div>
+
+<div class="songCard" onclick="playSong(1)">
+<img src="images/img2.jpeg">
+<p>Song 2</p>
+</div>
+
+<div class="songCard" onclick="playSong(2)">
+<img src="images/img3.jpeg">
+<p>Song 3</p>
+</div>
+
+</div>
+
+</div>
+
+
+<!-- Music Player -->
+
+<div class="player">
+
+<button onclick="previousSong()">⏮</button>
+
+<button onclick="playCurrent()">▶</button>
+
+<button onclick="pauseSong()">⏸</button>
+
+<button onclick="nextSong()">⏭</button>
+
+<br><br>
+
+<input type="range" id="progressBar" value="0">
+
+<p id="songName">No song playing</p>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
